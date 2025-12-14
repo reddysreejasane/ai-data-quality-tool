@@ -1,0 +1,9 @@
+Flask
+pandas
+numpy
+opencv-python
+pyyaml
+python-magic
+scikit-image
+matplotlib
+pytest

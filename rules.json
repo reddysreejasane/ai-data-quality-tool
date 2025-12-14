@@ -1,0 +1,4 @@
+{
+  "required_columns": ["text", "label"],
+  "allowed_labels": ["positive", "negative", "neutral"]
+}
